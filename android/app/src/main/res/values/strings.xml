@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SUPRIYA AI</string>
+    <string name="accessibility_service_label">SUPRIYA AI Screen Control</string>
+    <string name="accessibility_service_description">Allows SUPRIYA AI to read the active screen automatically, perform tap/swipe/scroll gestures, skip YouTube ads, and send WhatsApp messages.</string>
+    <string name="notification_service_label">SUPRIYA AI Notification Reader</string>
+</resources>

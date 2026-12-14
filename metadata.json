@@ -1,0 +1,6 @@
+{
+  "name": "Yesmin",
+  "description": "JARVIS-inspired live voice AI companion powered by Gemini Live Voice.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
